@@ -1,0 +1,241 @@
+sheet_row,feature_id,semantic_dimension,bin_no,bin_left,bin_right,bin_center,count
+2,S1,Form & Shape,1,-1,-0.9,-0.95,4
+3,S1,Form & Shape,2,-0.9,-0.8,-0.85,5
+4,S1,Form & Shape,3,-0.8,-0.7,-0.75,6
+5,S1,Form & Shape,4,-0.7,-0.6,-0.65,20
+6,S1,Form & Shape,5,-0.6,-0.5,-0.55,32
+7,S1,Form & Shape,6,-0.5,-0.4,-0.45,31
+8,S1,Form & Shape,7,-0.4,-0.3,-0.35,36
+9,S1,Form & Shape,8,-0.3,-0.2,-0.25,48
+10,S1,Form & Shape,9,-0.2,-0.1,-0.15,56
+11,S1,Form & Shape,10,-0.1,0,-0.05,45
+12,S1,Form & Shape,11,0,0.1,0.05,42
+13,S1,Form & Shape,12,0.1,0.2,0.15,29
+14,S1,Form & Shape,13,0.2,0.3,0.25,38
+15,S1,Form & Shape,14,0.3,0.4,0.35,26
+16,S1,Form & Shape,15,0.4,0.5,0.45,16
+17,S1,Form & Shape,16,0.5,0.6,0.55,6
+18,S1,Form & Shape,17,0.6,0.7,0.65,3
+19,S1,Form & Shape,18,0.7,0.8,0.75,5
+20,S1,Form & Shape,19,0.8,0.9,0.85,1
+21,S1,Form & Shape,20,0.9,1,0.95,1
+22,S2,Style Attributes,1,-1,-0.9,-0.95,8
+23,S2,Style Attributes,2,-0.9,-0.8,-0.85,8
+24,S2,Style Attributes,3,-0.8,-0.7,-0.75,11
+25,S2,Style Attributes,4,-0.7,-0.6,-0.65,20
+26,S2,Style Attributes,5,-0.6,-0.5,-0.55,32
+27,S2,Style Attributes,6,-0.5,-0.4,-0.45,50
+28,S2,Style Attributes,7,-0.4,-0.3,-0.35,47
+29,S2,Style Attributes,8,-0.3,-0.2,-0.25,46
+30,S2,Style Attributes,9,-0.2,-0.1,-0.15,55
+31,S2,Style Attributes,10,-0.1,0,-0.05,37
+32,S2,Style Attributes,11,0,0.1,0.05,39
+33,S2,Style Attributes,12,0.1,0.2,0.15,32
+34,S2,Style Attributes,13,0.2,0.3,0.25,19
+35,S2,Style Attributes,14,0.3,0.4,0.35,21
+36,S2,Style Attributes,15,0.4,0.5,0.45,10
+37,S2,Style Attributes,16,0.5,0.6,0.55,7
+38,S2,Style Attributes,17,0.6,0.7,0.65,3
+39,S2,Style Attributes,18,0.7,0.8,0.75,4
+40,S2,Style Attributes,19,0.8,0.9,0.85,1
+41,S2,Style Attributes,20,0.9,1,0.95,0
+42,S3,Material & Texture,1,-1,-0.9,-0.95,5
+43,S3,Material & Texture,2,-0.9,-0.8,-0.85,15
+44,S3,Material & Texture,3,-0.8,-0.7,-0.75,9
+45,S3,Material & Texture,4,-0.7,-0.6,-0.65,21
+46,S3,Material & Texture,5,-0.6,-0.5,-0.55,27
+47,S3,Material & Texture,6,-0.5,-0.4,-0.45,16
+48,S3,Material & Texture,7,-0.4,-0.3,-0.35,27
+49,S3,Material & Texture,8,-0.3,-0.2,-0.25,49
+50,S3,Material & Texture,9,-0.2,-0.1,-0.15,48
+51,S3,Material & Texture,10,-0.1,0,-0.05,33
+52,S3,Material & Texture,11,0,0.1,0.05,42
+53,S3,Material & Texture,12,0.1,0.2,0.15,38
+54,S3,Material & Texture,13,0.2,0.3,0.25,35
+55,S3,Material & Texture,14,0.3,0.4,0.35,24
+56,S3,Material & Texture,15,0.4,0.5,0.45,20
+57,S3,Material & Texture,16,0.5,0.6,0.55,16
+58,S3,Material & Texture,17,0.6,0.7,0.65,14
+59,S3,Material & Texture,18,0.7,0.8,0.75,5
+60,S3,Material & Texture,19,0.8,0.9,0.85,5
+61,S3,Material & Texture,20,0.9,1,0.95,1
+62,S4,Color Semantics,1,-1,-0.9,-0.95,1
+63,S4,Color Semantics,2,-0.9,-0.8,-0.85,8
+64,S4,Color Semantics,3,-0.8,-0.7,-0.75,5
+65,S4,Color Semantics,4,-0.7,-0.6,-0.65,17
+66,S4,Color Semantics,5,-0.6,-0.5,-0.55,19
+67,S4,Color Semantics,6,-0.5,-0.4,-0.45,30
+68,S4,Color Semantics,7,-0.4,-0.3,-0.35,23
+69,S4,Color Semantics,8,-0.3,-0.2,-0.25,38
+70,S4,Color Semantics,9,-0.2,-0.1,-0.15,37
+71,S4,Color Semantics,10,-0.1,0,-0.05,42
+72,S4,Color Semantics,11,0,0.1,0.05,50
+73,S4,Color Semantics,12,0.1,0.2,0.15,35
+74,S4,Color Semantics,13,0.2,0.3,0.25,36
+75,S4,Color Semantics,14,0.3,0.4,0.35,23
+76,S4,Color Semantics,15,0.4,0.5,0.45,27
+77,S4,Color Semantics,16,0.5,0.6,0.55,27
+78,S4,Color Semantics,17,0.6,0.7,0.65,8
+79,S4,Color Semantics,18,0.7,0.8,0.75,11
+80,S4,Color Semantics,19,0.8,0.9,0.85,9
+81,S4,Color Semantics,20,0.9,1,0.95,4
+82,S5,Structure & Craftsmanship,1,-1,-0.9,-0.95,4
+83,S5,Structure & Craftsmanship,2,-0.9,-0.8,-0.85,9
+84,S5,Structure & Craftsmanship,3,-0.8,-0.7,-0.75,14
+85,S5,Structure & Craftsmanship,4,-0.7,-0.6,-0.65,16
+86,S5,Structure & Craftsmanship,5,-0.6,-0.5,-0.55,25
+87,S5,Structure & Craftsmanship,6,-0.5,-0.4,-0.45,27
+88,S5,Structure & Craftsmanship,7,-0.4,-0.3,-0.35,39
+89,S5,Structure & Craftsmanship,8,-0.3,-0.2,-0.25,45
+90,S5,Structure & Craftsmanship,9,-0.2,-0.1,-0.15,42
+91,S5,Structure & Craftsmanship,10,-0.1,0,-0.05,47
+92,S5,Structure & Craftsmanship,11,0,0.1,0.05,38
+93,S5,Structure & Craftsmanship,12,0.1,0.2,0.15,35
+94,S5,Structure & Craftsmanship,13,0.2,0.3,0.25,22
+95,S5,Structure & Craftsmanship,14,0.3,0.4,0.35,25
+96,S5,Structure & Craftsmanship,15,0.4,0.5,0.45,21
+97,S5,Structure & Craftsmanship,16,0.5,0.6,0.55,18
+98,S5,Structure & Craftsmanship,17,0.6,0.7,0.65,10
+99,S5,Structure & Craftsmanship,18,0.7,0.8,0.75,5
+100,S5,Structure & Craftsmanship,19,0.8,0.9,0.85,2
+101,S5,Structure & Craftsmanship,20,0.9,1,0.95,6
+102,S6,Functional Requirements,1,-1,-0.9,-0.95,1
+103,S6,Functional Requirements,2,-0.9,-0.8,-0.85,3
+104,S6,Functional Requirements,3,-0.8,-0.7,-0.75,6
+105,S6,Functional Requirements,4,-0.7,-0.6,-0.65,9
+106,S6,Functional Requirements,5,-0.6,-0.5,-0.55,18
+107,S6,Functional Requirements,6,-0.5,-0.4,-0.45,30
+108,S6,Functional Requirements,7,-0.4,-0.3,-0.35,32
+109,S6,Functional Requirements,8,-0.3,-0.2,-0.25,38
+110,S6,Functional Requirements,9,-0.2,-0.1,-0.15,34
+111,S6,Functional Requirements,10,-0.1,0,-0.05,43
+112,S6,Functional Requirements,11,0,0.1,0.05,53
+113,S6,Functional Requirements,12,0.1,0.2,0.15,54
+114,S6,Functional Requirements,13,0.2,0.3,0.25,36
+115,S6,Functional Requirements,14,0.3,0.4,0.35,29
+116,S6,Functional Requirements,15,0.4,0.5,0.45,28
+117,S6,Functional Requirements,16,0.5,0.6,0.55,12
+118,S6,Functional Requirements,17,0.6,0.7,0.65,12
+119,S6,Functional Requirements,18,0.7,0.8,0.75,7
+120,S6,Functional Requirements,19,0.8,0.9,0.85,3
+121,S6,Functional Requirements,20,0.9,1,0.95,2
+122,S7,Ergonomics & UX,1,-1,-0.9,-0.95,19
+123,S7,Ergonomics & UX,2,-0.9,-0.8,-0.85,41
+124,S7,Ergonomics & UX,3,-0.8,-0.7,-0.75,58
+125,S7,Ergonomics & UX,4,-0.7,-0.6,-0.65,42
+126,S7,Ergonomics & UX,5,-0.6,-0.5,-0.55,46
+127,S7,Ergonomics & UX,6,-0.5,-0.4,-0.45,60
+128,S7,Ergonomics & UX,7,-0.4,-0.3,-0.35,41
+129,S7,Ergonomics & UX,8,-0.3,-0.2,-0.25,50
+130,S7,Ergonomics & UX,9,-0.2,-0.1,-0.15,25
+131,S7,Ergonomics & UX,10,-0.1,0,-0.05,25
+132,S7,Ergonomics & UX,11,0,0.1,0.05,20
+133,S7,Ergonomics & UX,12,0.1,0.2,0.15,8
+134,S7,Ergonomics & UX,13,0.2,0.3,0.25,10
+135,S7,Ergonomics & UX,14,0.3,0.4,0.35,5
+136,S7,Ergonomics & UX,15,0.4,0.5,0.45,0
+137,S7,Ergonomics & UX,16,0.5,0.6,0.55,0
+138,S7,Ergonomics & UX,17,0.6,0.7,0.65,0
+139,S7,Ergonomics & UX,18,0.7,0.8,0.75,0
+140,S7,Ergonomics & UX,19,0.8,0.9,0.85,0
+141,S7,Ergonomics & UX,20,0.9,1,0.95,0
+142,S8,Emotional & Value Needs,1,-1,-0.9,-0.95,3
+143,S8,Emotional & Value Needs,2,-0.9,-0.8,-0.85,2
+144,S8,Emotional & Value Needs,3,-0.8,-0.7,-0.75,9
+145,S8,Emotional & Value Needs,4,-0.7,-0.6,-0.65,27
+146,S8,Emotional & Value Needs,5,-0.6,-0.5,-0.55,18
+147,S8,Emotional & Value Needs,6,-0.5,-0.4,-0.45,21
+148,S8,Emotional & Value Needs,7,-0.4,-0.3,-0.35,30
+149,S8,Emotional & Value Needs,8,-0.3,-0.2,-0.25,25
+150,S8,Emotional & Value Needs,9,-0.2,-0.1,-0.15,27
+151,S8,Emotional & Value Needs,10,-0.1,0,-0.05,37
+152,S8,Emotional & Value Needs,11,0,0.1,0.05,42
+153,S8,Emotional & Value Needs,12,0.1,0.2,0.15,45
+154,S8,Emotional & Value Needs,13,0.2,0.3,0.25,33
+155,S8,Emotional & Value Needs,14,0.3,0.4,0.35,29
+156,S8,Emotional & Value Needs,15,0.4,0.5,0.45,28
+157,S8,Emotional & Value Needs,16,0.5,0.6,0.55,29
+158,S8,Emotional & Value Needs,17,0.6,0.7,0.65,12
+159,S8,Emotional & Value Needs,18,0.7,0.8,0.75,16
+160,S8,Emotional & Value Needs,19,0.8,0.9,0.85,11
+161,S8,Emotional & Value Needs,20,0.9,1,0.95,6
+162,S9,Quality & Reliability,1,-1,-0.9,-0.95,3
+163,S9,Quality & Reliability,2,-0.9,-0.8,-0.85,5
+164,S9,Quality & Reliability,3,-0.8,-0.7,-0.75,5
+165,S9,Quality & Reliability,4,-0.7,-0.6,-0.65,11
+166,S9,Quality & Reliability,5,-0.6,-0.5,-0.55,14
+167,S9,Quality & Reliability,6,-0.5,-0.4,-0.45,27
+168,S9,Quality & Reliability,7,-0.4,-0.3,-0.35,31
+169,S9,Quality & Reliability,8,-0.3,-0.2,-0.25,38
+170,S9,Quality & Reliability,9,-0.2,-0.1,-0.15,33
+171,S9,Quality & Reliability,10,-0.1,0,-0.05,42
+172,S9,Quality & Reliability,11,0,0.1,0.05,40
+173,S9,Quality & Reliability,12,0.1,0.2,0.15,54
+174,S9,Quality & Reliability,13,0.2,0.3,0.25,36
+175,S9,Quality & Reliability,14,0.3,0.4,0.35,35
+176,S9,Quality & Reliability,15,0.4,0.5,0.45,29
+177,S9,Quality & Reliability,16,0.5,0.6,0.55,21
+178,S9,Quality & Reliability,17,0.6,0.7,0.65,13
+179,S9,Quality & Reliability,18,0.7,0.8,0.75,9
+180,S9,Quality & Reliability,19,0.8,0.9,0.85,4
+181,S9,Quality & Reliability,20,0.9,1,0.95,0
+182,S10,Sustainability,1,-1,-0.9,-0.95,5
+183,S10,Sustainability,2,-0.9,-0.8,-0.85,25
+184,S10,Sustainability,3,-0.8,-0.7,-0.75,28
+185,S10,Sustainability,4,-0.7,-0.6,-0.65,36
+186,S10,Sustainability,5,-0.6,-0.5,-0.55,39
+187,S10,Sustainability,6,-0.5,-0.4,-0.45,44
+188,S10,Sustainability,7,-0.4,-0.3,-0.35,37
+189,S10,Sustainability,8,-0.3,-0.2,-0.25,42
+190,S10,Sustainability,9,-0.2,-0.1,-0.15,39
+191,S10,Sustainability,10,-0.1,0,-0.05,40
+192,S10,Sustainability,11,0,0.1,0.05,38
+193,S10,Sustainability,12,0.1,0.2,0.15,20
+194,S10,Sustainability,13,0.2,0.3,0.25,17
+195,S10,Sustainability,14,0.3,0.4,0.35,17
+196,S10,Sustainability,15,0.4,0.5,0.45,9
+197,S10,Sustainability,16,0.5,0.6,0.55,8
+198,S10,Sustainability,17,0.6,0.7,0.65,6
+199,S10,Sustainability,18,0.7,0.8,0.75,0
+200,S10,Sustainability,19,0.8,0.9,0.85,0
+201,S10,Sustainability,20,0.9,1,0.95,0
+202,S11,Semantic Coherence,1,-1,-0.9,-0.95,10
+203,S11,Semantic Coherence,2,-0.9,-0.8,-0.85,8
+204,S11,Semantic Coherence,3,-0.8,-0.7,-0.75,9
+205,S11,Semantic Coherence,4,-0.7,-0.6,-0.65,10
+206,S11,Semantic Coherence,5,-0.6,-0.5,-0.55,21
+207,S11,Semantic Coherence,6,-0.5,-0.4,-0.45,25
+208,S11,Semantic Coherence,7,-0.4,-0.3,-0.35,38
+209,S11,Semantic Coherence,8,-0.3,-0.2,-0.25,32
+210,S11,Semantic Coherence,9,-0.2,-0.1,-0.15,37
+211,S11,Semantic Coherence,10,-0.1,0,-0.05,37
+212,S11,Semantic Coherence,11,0,0.1,0.05,40
+213,S11,Semantic Coherence,12,0.1,0.2,0.15,36
+214,S11,Semantic Coherence,13,0.2,0.3,0.25,29
+215,S11,Semantic Coherence,14,0.3,0.4,0.35,33
+216,S11,Semantic Coherence,15,0.4,0.5,0.45,32
+217,S11,Semantic Coherence,16,0.5,0.6,0.55,21
+218,S11,Semantic Coherence,17,0.6,0.7,0.65,16
+219,S11,Semantic Coherence,18,0.7,0.8,0.75,5
+220,S11,Semantic Coherence,19,0.8,0.9,0.85,7
+221,S11,Semantic Coherence,20,0.9,1,0.95,4
+222,S12,Mesh Complexity,1,-1,-0.9,-0.95,5
+223,S12,Mesh Complexity,2,-0.9,-0.8,-0.85,4
+224,S12,Mesh Complexity,3,-0.8,-0.7,-0.75,10
+225,S12,Mesh Complexity,4,-0.7,-0.6,-0.65,9
+226,S12,Mesh Complexity,5,-0.6,-0.5,-0.55,12
+227,S12,Mesh Complexity,6,-0.5,-0.4,-0.45,28
+228,S12,Mesh Complexity,7,-0.4,-0.3,-0.35,17
+229,S12,Mesh Complexity,8,-0.3,-0.2,-0.25,33
+230,S12,Mesh Complexity,9,-0.2,-0.1,-0.15,31
+231,S12,Mesh Complexity,10,-0.1,0,-0.05,47
+232,S12,Mesh Complexity,11,0,0.1,0.05,33
+233,S12,Mesh Complexity,12,0.1,0.2,0.15,35
+234,S12,Mesh Complexity,13,0.2,0.3,0.25,44
+235,S12,Mesh Complexity,14,0.3,0.4,0.35,37
+236,S12,Mesh Complexity,15,0.4,0.5,0.45,29
+237,S12,Mesh Complexity,16,0.5,0.6,0.55,25
+238,S12,Mesh Complexity,17,0.6,0.7,0.65,25
+239,S12,Mesh Complexity,18,0.7,0.8,0.75,8
+240,S12,Mesh Complexity,19,0.8,0.9,0.85,9
+241,S12,Mesh Complexity,20,0.9,1,0.95,9

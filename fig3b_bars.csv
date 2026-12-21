@@ -1,0 +1,20 @@
+sheet_row,feature_id,semantic_dimension,reported_bar_value,global_group
+3,S1,Form & Shape,3.98,Geometry
+4,S2,Style Attributes,3.62,Style
+5,S3,Material & Texture,3.61,Texture
+6,S4,Color Semantics,3.23,Texture
+7,S5,Structure & Craftsmanship,2.97,Geometry
+8,S6,Functional Requirements,2.86,Geometry
+9,S7,Ergonomics & UX,2.21,Semantics
+10,S8,Emotional & Value Needs,1.82,Semantics
+11,S9,Quality & Reliability,0.67,Semantics
+12,S10,Sustainability,0.52,Semantics
+13,S11,Semantic Coherence,0.09,Semantics
+14,S12,Mesh Complexity,0.03,Geometry
+20,Global SHAP (bottom),,,
+21,group,percentage,,
+22,Geometry,39.2,,
+23,Texture,22.89,,
+24,Semantics,20.16,,
+25,Style,10.15,,
+26,Faces,7.6,,
