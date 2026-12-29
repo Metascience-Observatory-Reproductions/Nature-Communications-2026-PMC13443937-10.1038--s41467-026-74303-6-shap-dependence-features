@@ -317,6 +317,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and diff for `x` and `shap_value`, every row |
 | `checks.py` | consistency checks (stream positions, histograms, curves, Fig. 3b, figure comparison) |
 | `make_overlays.py` | measures Fig. 3c in the article PDF, writes `figure_comparison.csv` and the replot |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | per-panel comparison of Fig. 3c with the file |
 | `overlays/figure_3c_replot.png` | Fig. 3c replotted from the file |
 | `screen/` | `rngdetect` screen inputs and output for the Fig. 3b beeswarm columns |
@@ -329,7 +330,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs the article PDF in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 

@@ -35,6 +35,10 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 PDF = "sources/10.1038--s41467-026-74303-6.pdf"
 PAGE = 4                    # 0-based page index of Fig. 3
 SCALE = 6                   # pixels per PDF point
